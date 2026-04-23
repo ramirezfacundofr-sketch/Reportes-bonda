@@ -905,61 +905,10 @@
 
     </div>
 
-    <!-- ══ 1. SITIO WEB ═══════════════════════════════════════════════════ -->
-    <section class="report-section" id="web">
-
-      <!-- Contenedor card -->
-      <div style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow-sm);overflow:hidden;margin-bottom:20px;">
-
-        <!-- Header dentro del card -->
-        <div style="padding:14px 20px;border-bottom:1px solid var(--border);">
-          <div class="section-title">Visitas y dispositivos</div>
-        </div>
-
-        <!-- KPI strip -->
-        <div style="display:grid;grid-template-columns:repeat(5,1fr);border-bottom:1px solid var(--border);">
-          <div style="padding:18px 20px;border-right:1px solid var(--border);">
-            <div style="font-size:11px;color:var(--text-muted);text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px;">Visitas totales</div>
-            <div style="font-size:26px;font-weight:700;letter-spacing:-0.5px;color:var(--text-primary);">2.066</div>
-          </div>
-          <div style="padding:18px 20px;border-right:1px solid var(--border);">
-            <div style="font-size:11px;color:var(--text-muted);text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px;">Páginas vistas</div>
-            <div style="font-size:26px;font-weight:700;letter-spacing:-0.5px;color:var(--text-primary);">9.964</div>
-          </div>
-          <div style="padding:18px 20px;border-right:1px solid var(--border);">
-            <div style="font-size:11px;color:var(--text-muted);text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px;">Tiempo promedio</div>
-            <div style="font-size:26px;font-weight:700;letter-spacing:-0.5px;color:var(--text-primary);">04:39</div>
-          </div>
-          <div style="padding:18px 20px;border-right:1px solid var(--border);">
-            <div style="font-size:11px;color:var(--text-muted);text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px;">Accesos Mobile</div>
-            <div style="display:flex;align-items:baseline;gap:8px;">
-              <div style="font-size:26px;font-weight:700;letter-spacing:-0.5px;color:var(--text-primary);">55%</div>
-              <div style="height:6px;flex:1;background:var(--border);border-radius:3px;align-self:center;overflow:hidden;"><div style="height:100%;width:55%;background:var(--purple);border-radius:3px;"></div></div>
-            </div>
-          </div>
-          <div style="padding:18px 20px;">
-            <div style="font-size:11px;color:var(--text-muted);text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px;">Accesos Desktop</div>
-            <div style="display:flex;align-items:baseline;gap:8px;">
-              <div style="font-size:26px;font-weight:700;letter-spacing:-0.5px;color:var(--text-primary);">45%</div>
-              <div style="height:6px;flex:1;background:var(--border);border-radius:3px;align-self:center;overflow:hidden;"><div style="height:100%;width:45%;background:#D09AFF;border-radius:3px;"></div></div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Gráfico dentro del contenedor -->
-        <div style="padding:20px;border-top:1px solid var(--border);">
-          <div class="chart-title">Páginas vistas por dispositivo</div>
-          <div class="chart-subtitle">Mes anterior</div>
-          <canvas id="webBarChart" height="45"></canvas>
-        </div>
-
-      </div><!-- /card container -->
-    </section>
-
     <!-- ══ ACTIVIDAD DE USUARIOS ════════════════════════════════════════════ -->
     <div class="table-card" style="margin-bottom:36px;">
       <div style="padding:16px 20px 20px;border-bottom:1px solid var(--border);">
-        <div class="table-card-title" style="margin-bottom:14px;">Historial de actividad</div>
+        <div class="table-card-title" style="margin-bottom:14px;">Uso de la plataforma</div>
         <div style="display:flex;align-items:center;gap:8px;">
           <div style="display:flex;align-items:center;gap:8px;border:1px solid var(--border);border-radius:8px;padding:6px 12px;background:var(--bg);font-size:13px;color:var(--text-secondary);flex:1;max-width:340px;">
             <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
@@ -1053,6 +1002,57 @@
       </table>
     </div>
     </div>
+
+    <!-- ══ 1. SITIO WEB ═══════════════════════════════════════════════════ -->
+    <section class="report-section" id="web">
+
+      <!-- Contenedor card -->
+      <div style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow-sm);overflow:hidden;margin-bottom:20px;">
+
+        <!-- Header dentro del card -->
+        <div style="padding:14px 20px;border-bottom:1px solid var(--border);">
+          <div class="section-title">Visitas y dispositivos</div>
+        </div>
+
+        <!-- KPI strip -->
+        <div style="display:grid;grid-template-columns:repeat(5,1fr);border-bottom:1px solid var(--border);">
+          <div style="padding:18px 20px;border-right:1px solid var(--border);">
+            <div style="font-size:11px;color:var(--text-muted);text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px;">Visitas totales</div>
+            <div style="font-size:26px;font-weight:700;letter-spacing:-0.5px;color:var(--text-primary);">2.066</div>
+          </div>
+          <div style="padding:18px 20px;border-right:1px solid var(--border);">
+            <div style="font-size:11px;color:var(--text-muted);text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px;">Páginas vistas</div>
+            <div style="font-size:26px;font-weight:700;letter-spacing:-0.5px;color:var(--text-primary);">9.964</div>
+          </div>
+          <div style="padding:18px 20px;border-right:1px solid var(--border);">
+            <div style="font-size:11px;color:var(--text-muted);text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px;">Tiempo promedio</div>
+            <div style="font-size:26px;font-weight:700;letter-spacing:-0.5px;color:var(--text-primary);">04:39</div>
+          </div>
+          <div style="padding:18px 20px;border-right:1px solid var(--border);">
+            <div style="font-size:11px;color:var(--text-muted);text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px;">Accesos Mobile</div>
+            <div style="display:flex;align-items:baseline;gap:8px;">
+              <div style="font-size:26px;font-weight:700;letter-spacing:-0.5px;color:var(--text-primary);">55%</div>
+              <div style="height:6px;flex:1;background:var(--border);border-radius:3px;align-self:center;overflow:hidden;"><div style="height:100%;width:55%;background:var(--purple);border-radius:3px;"></div></div>
+            </div>
+          </div>
+          <div style="padding:18px 20px;">
+            <div style="font-size:11px;color:var(--text-muted);text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px;">Accesos Desktop</div>
+            <div style="display:flex;align-items:baseline;gap:8px;">
+              <div style="font-size:26px;font-weight:700;letter-spacing:-0.5px;color:var(--text-primary);">45%</div>
+              <div style="height:6px;flex:1;background:var(--border);border-radius:3px;align-self:center;overflow:hidden;"><div style="height:100%;width:45%;background:#D09AFF;border-radius:3px;"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Gráfico dentro del contenedor -->
+        <div style="padding:20px;border-top:1px solid var(--border);">
+          <div class="chart-title">Páginas vistas por dispositivo</div>
+          <div class="chart-subtitle">Mes anterior</div>
+          <canvas id="webBarChart" height="45"></canvas>
+        </div>
+
+      </div><!-- /card container -->
+    </section>
 
     <!-- ══ SUSCRIPCIONES + BENEFICIOS — lado a lado ══════════════════════ -->
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:32px;">
